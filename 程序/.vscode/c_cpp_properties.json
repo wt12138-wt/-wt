@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "name": "STM32F103xB",
+            "includePath": [
+                "${workspaceFolder}/ROBOOT_DOG/Core/Inc",
+                "${workspaceFolder}/ROBOOT_DOG/Hardware/PCA9685",
+                "${workspaceFolder}/ROBOOT_DOG/Drivers/STM32F1xx_HAL_Driver/Inc",
+                "${workspaceFolder}/ROBOOT_DOG/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy",
+                "${workspaceFolder}/ROBOOT_DOG/Drivers/CMSIS/Device/ST/STM32F1xx/Include",
+                "${workspaceFolder}/ROBOOT_DOG/Drivers/CMSIS/Include"
+            ],
+            "defines": [
+                "USE_HAL_DRIVER",
+                "STM32F103xB"
+            ],
+            "compilerPath": "C:/Program Files (x86)/Arm GNU Toolchain arm-none-eabi/12.2 rel1/bin/arm-none-eabi-gcc.exe",
+            "cStandard": "gnu11",
+            "cppStandard": "gnu++17",
+            "intelliSenseMode": "windows-gcc-arm"
+        }
+    ],
+    "version": 4
+}
